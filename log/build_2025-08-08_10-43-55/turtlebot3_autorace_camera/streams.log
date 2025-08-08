@@ -1,0 +1,32 @@
+[1.070s] Invoking command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera': PYTHONPATH=/home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/build --no-deps symlink_data
+[1.251s] running develop
+[1.377s] running egg_info
+[1.377s] creating turtlebot3_autorace_camera.egg-info
+[1.378s] writing turtlebot3_autorace_camera.egg-info/PKG-INFO
+[1.378s] writing dependency_links to turtlebot3_autorace_camera.egg-info/dependency_links.txt
+[1.378s] writing entry points to turtlebot3_autorace_camera.egg-info/entry_points.txt
+[1.378s] writing requirements to turtlebot3_autorace_camera.egg-info/requires.txt
+[1.378s] writing top-level names to turtlebot3_autorace_camera.egg-info/top_level.txt
+[1.378s] writing manifest file 'turtlebot3_autorace_camera.egg-info/SOURCES.txt'
+[1.379s] reading manifest file 'turtlebot3_autorace_camera.egg-info/SOURCES.txt'
+[1.379s] writing manifest file 'turtlebot3_autorace_camera.egg-info/SOURCES.txt'
+[1.380s] running build_ext
+[1.381s] Creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/lib/python3.10/site-packages/turtlebot3-autorace-camera.egg-link (link to .)
+[1.381s] Installing image_compensation script to /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/lib/turtlebot3_autorace_camera
+[1.381s] Installing image_projection script to /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/lib/turtlebot3_autorace_camera
+[1.382s] 
+[1.382s] Installed /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera
+[1.382s] running symlink_data
+[1.382s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/ament_index
+[1.382s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/ament_index/resource_index
+[1.382s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/ament_index/resource_index/packages
+[1.382s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/resource/turtlebot3_autorace_camera -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/ament_index/resource_index/packages
+[1.382s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/package.xml -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/turtlebot3_autorace_camera
+[1.382s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/turtlebot3_autorace_camera/launch
+[1.382s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/launch/intrinsic_camera_calibration.launch.py -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/turtlebot3_autorace_camera/launch
+[1.382s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/launch/extrinsic_camera_calibration.launch.py -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/turtlebot3_autorace_camera/launch
+[1.382s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/turtlebot3_autorace_camera/calibration
+[1.382s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/turtlebot3_autorace_camera/calibration/extrinsic_calibration
+[1.383s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/calibration/extrinsic_calibration/projection.yaml -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/turtlebot3_autorace_camera/calibration/extrinsic_calibration
+[1.383s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/calibration/extrinsic_calibration/compensation.yaml -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/share/turtlebot3_autorace_camera/calibration/extrinsic_calibration
+[1.404s] Invoked command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera' returned '0': PYTHONPATH=/home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_camera/build --no-deps symlink_data

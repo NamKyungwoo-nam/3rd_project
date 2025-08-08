@@ -1,0 +1,35 @@
+[1.070s] Invoking command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission': PYTHONPATH=/home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/build --no-deps symlink_data
+[1.379s] running develop
+[1.515s] running egg_info
+[1.516s] creating turtlebot3_autorace_mission.egg-info
+[1.516s] writing turtlebot3_autorace_mission.egg-info/PKG-INFO
+[1.516s] writing dependency_links to turtlebot3_autorace_mission.egg-info/dependency_links.txt
+[1.516s] writing entry points to turtlebot3_autorace_mission.egg-info/entry_points.txt
+[1.516s] writing requirements to turtlebot3_autorace_mission.egg-info/requires.txt
+[1.516s] writing top-level names to turtlebot3_autorace_mission.egg-info/top_level.txt
+[1.516s] writing manifest file 'turtlebot3_autorace_mission.egg-info/SOURCES.txt'
+[1.517s] reading manifest file 'turtlebot3_autorace_mission.egg-info/SOURCES.txt'
+[1.517s] writing manifest file 'turtlebot3_autorace_mission.egg-info/SOURCES.txt'
+[1.518s] running build_ext
+[1.518s] Creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/lib/python3.10/site-packages/turtlebot3-autorace-mission.egg-link (link to .)
+[1.519s] Installing avoid_construction script to /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/lib/turtlebot3_autorace_mission
+[1.519s] Installing control_lane script to /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/lib/turtlebot3_autorace_mission
+[1.519s] Installing mission_tunnel script to /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/lib/turtlebot3_autorace_mission
+[1.519s] 
+[1.519s] Installed /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission
+[1.519s] running symlink_data
+[1.519s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/ament_index
+[1.519s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/ament_index/resource_index
+[1.520s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/ament_index/resource_index/packages
+[1.520s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/resource/turtlebot3_autorace_mission -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/ament_index/resource_index/packages
+[1.520s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/package.xml -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission
+[1.520s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission/launch
+[1.520s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/launch/mission_tunnel.launch.py -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission/launch
+[1.520s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/launch/mission_construction.launch.py -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission/launch
+[1.520s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/launch/control_lane.launch.py -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission/launch
+[1.520s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission/param
+[1.520s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/param/navigation.yaml -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission/param
+[1.520s] creating /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission/map
+[1.520s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/map/map.yaml -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission/map
+[1.520s] symbolically linking /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/map/map.pgm -> /home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/share/turtlebot3_autorace_mission/map
+[1.538s] Invoked command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission' returned '0': PYTHONPATH=/home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/kyungwoo/turtlebot3_ws/build/turtlebot3_autorace_mission/build --no-deps symlink_data

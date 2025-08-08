@@ -1,0 +1,293 @@
+[0.575s] Invoking command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_teleop:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_example:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake /home/kyungwoo/turtlebot3_ws/src/turtlebot3_simulations/turtlebot3_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo
+[0.663s] -- The C compiler identification is GNU 11.4.0
+[0.742s] -- The CXX compiler identification is GNU 11.4.0
+[0.751s] -- Detecting C compiler ABI info
+[0.834s] -- Detecting C compiler ABI info - done
+[0.834s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.834s] -- Detecting C compile features
+[0.835s] -- Detecting C compile features - done
+[0.836s] -- Detecting CXX compiler ABI info
+[0.882s] -- Detecting CXX compiler ABI info - done
+[0.891s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.891s] -- Detecting CXX compile features
+[0.891s] -- Detecting CXX compile features - done
+[0.896s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.035s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.119s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.180s] [33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):
+[1.180s]   The package name passed to `find_package_handle_standard_args` (PkgConfig)
+[1.180s]   does not match the name of the calling package (gazebo).  This can lead to
+[1.180s]   problems in calling code that expects `find_package` result variables
+[1.180s]   (e.g., `_FOUND`) to follow a certain pattern.
+[1.180s] Call Stack (most recent call first):
+[1.180s]   /usr/share/cmake-3.22/Modules/FindPkgConfig.cmake:99 (find_package_handle_standard_args)
+[1.180s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:72 (include)
+[1.180s]   CMakeLists.txt:23 (find_package)
+[1.180s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.180s] [0m
+[1.180s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[1.185s] -- Checking for module 'bullet>=2.82'
+[1.199s] --   Found bullet, version 3.05
+[1.312s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[1.352s] -- Found assimp: /usr/include (found version "5.2.0") 
+[1.378s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[1.565s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[1.589s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[1.599s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.607s] -- Searching for dependencies of ignition-math6
+[1.608s] -- Looking for OGRE...
+[1.608s] -- OGRE_PREFIX_WATCH changed.
+[1.612s] -- Checking for module 'OGRE'
+[1.625s] --   Found OGRE, version 1.9.0
+[1.651s] -- Found Ogre Ghadamon (1.9.0)
+[1.662s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[1.669s] -- Looking for OGRE_Paging...
+[1.678s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[1.678s] -- Looking for OGRE_Terrain...
+[1.687s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[1.687s] -- Looking for OGRE_Property...
+[1.696s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[1.696s] -- Looking for OGRE_RTShaderSystem...
+[1.705s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[1.705s] -- Looking for OGRE_Volume...
+[1.713s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[1.714s] -- Looking for OGRE_Overlay...
+[1.721s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[1.819s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.822s] -- Looking for ignition-transport8 -- found version 8.2.1
+[1.822s] -- Searching for dependencies of ignition-transport8
+[1.835s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[1.843s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.846s] -- Checking for module 'libzmq >= 4'
+[1.859s] --   Found libzmq , version 4.3.4
+[1.887s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[1.893s] -- Checking for module 'uuid'
+[1.904s] --   Found uuid, version 2.37.2
+[1.930s] -- Found UUID: TRUE  
+[1.932s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.933s] -- Searching for dependencies of ignition-msgs5
+[1.946s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.950s] -- Checking for module 'tinyxml2'
+[1.961s] --   Found tinyxml2, version 9.0.0
+[1.990s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.992s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.992s] -- Searching for dependencies of ignition-common3
+[1.993s] -- Looking for dlfcn.h - found
+[1.994s] -- Looking for libdl - found
+[1.994s] -- Found DL: TRUE  
+[2.007s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[2.008s] -- Searching for <ignition-common3> component [graphics]
+[2.012s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[2.012s] -- Searching for dependencies of ignition-common3-graphics
+[2.012s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.015s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[2.016s] -- Searching for dependencies of ignition-fuel_tools4
+[2.079s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[2.087s] -- Checking for module 'jsoncpp'
+[2.099s] --   Found jsoncpp, version 1.9.5
+[2.126s] -- Found JSONCPP: TRUE  
+[2.131s] -- Checking for module 'libzip'
+[2.142s] --   Found libzip, version 1.7.3
+[2.170s] -- Found ZIP: TRUE  
+[2.170s] -- Looking for ignition-common3 -- found version 3.14.0
+[2.171s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.171s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[2.179s] -- Found gazebo_ros_pkgs: 3.9.0 (/opt/ros/humble/share/gazebo_ros_pkgs/cmake)
+[2.181s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.206s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.211s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.217s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.226s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.239s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.264s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.274s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[2.302s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.304s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.371s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.389s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.420s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.428s] -- Found Threads: TRUE  
+[2.454s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.466s] -- Found tf2: 0.25.15 (/opt/ros/humble/share/tf2/cmake)
+[2.523s] -- Configuring done
+[2.560s] -- Generating done
+[2.565s] -- Build files have been written to: /home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo
+[2.573s] Invoked command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_teleop:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_example:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake /home/kyungwoo/turtlebot3_ws/src/turtlebot3_simulations/turtlebot3_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo
+[2.575s] Invoking command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_teleop:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_example:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo -- -j16 -l16
+[2.613s] [  8%] [32mBuilding CXX object CMakeFiles/obstacles.dir/src/obstacles.cpp.o[0m
+[2.614s] [ 25%] [32mBuilding CXX object CMakeFiles/turtlebot3_drive.dir/src/turtlebot3_drive.cpp.o[0m
+[2.614s] [ 25%] [32mBuilding CXX object CMakeFiles/obstacle1.dir/src/obstacle1.cpp.o[0m
+[2.615s] [ 33%] [32mBuilding CXX object CMakeFiles/traffic_bar_plugin.dir/src/traffic_bar_plugin.cpp.o[0m
+[2.617s] [ 41%] [32mBuilding CXX object CMakeFiles/obstacle2.dir/src/obstacle2.cpp.o[0m
+[2.617s] [ 50%] [32mBuilding CXX object CMakeFiles/traffic_light_plugin.dir/src/traffic_light_plugin.cpp.o[0m
+[11.002s] [ 58%] [32m[1mLinking CXX executable turtlebot3_drive[0m
+[11.504s] [ 66%] [32m[1mLinking CXX shared library libobstacle1.so[0m
+[11.504s] [ 66%] Built target turtlebot3_drive
+[11.627s] [ 75%] [32m[1mLinking CXX shared library libobstacle2.so[0m
+[11.687s] [ 83%] [32m[1mLinking CXX shared library libobstacles.so[0m
+[11.702s] [ 83%] Built target obstacle1
+[11.789s] [ 83%] Built target obstacle2
+[11.840s] [ 83%] Built target obstacles
+[13.308s] [ 91%] [32m[1mLinking CXX shared library libtraffic_bar_plugin.so[0m
+[13.452s] [ 91%] Built target traffic_bar_plugin
+[13.620s] [100%] [32m[1mLinking CXX shared library libtraffic_light_plugin.so[0m
+[13.780s] [100%] Built target traffic_light_plugin
+[13.788s] Invoked command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_teleop:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_example:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --build /home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo -- -j16 -l16
+[13.789s] Invoking command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_teleop:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_example:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo
+[13.794s] -- Install configuration: ""
+[13.794s] -- Execute custom install script
+[13.794s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/lib/turtlebot3_gazebo/turtlebot3_drive
+[13.801s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/empty_world.launch.py
+[13.807s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/multi_robot.launch.py
+[13.816s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/multi_spawn_turtlebot3.launch.py
+[13.824s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/robot_state_publisher.launch.py
+[13.832s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/spawn_turtlebot3.launch.py
+[13.839s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_autorace_2020.launch.py
+[13.844s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage1.launch.py
+[13.849s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage2.launch.py
+[13.855s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage3.launch.py
+[13.862s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_dqn_stage4.launch.py
+[13.869s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_house.launch.py
+[13.877s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//launch/turtlebot3_world.launch.py
+[13.887s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/materials/checker.png
+[13.895s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/materials/scripts/checker.material
+[13.900s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/materials/textures/checker.png
+[13.906s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/model.config
+[13.915s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/checker/model.sdf
+[13.921s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/materials/scripts/course.material
+[13.927s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/materials/textures/course.png
+[13.932s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/model.config
+[13.939s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/course/model.sdf
+[13.946s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/materials/scripts/traffic_bar.material
+[13.952s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/materials/textures/traffic_bar.png
+[13.957s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/model.config
+[13.963s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_bar/model.sdf
+[13.970s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/materials/scripts/traffic_construction.material
+[13.977s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/materials/textures/traffic_construction.png
+[13.984s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/model.config
+[13.990s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_construction/model.sdf
+[13.997s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/materials/scripts/traffic_intersection.material
+[14.003s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/materials/textures/traffic_intersection.png
+[14.012s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/model.config
+[14.019s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_intersection/model.sdf
+[14.024s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/materials/scripts/traffic_is_left.material
+[14.030s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/materials/textures/traffic_left.png
+[14.037s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/model.config
+[14.046s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_left/model.sdf
+[14.052s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/scripts/traffic_light.material
+[14.059s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light.png
+[14.066s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light_green.png
+[14.073s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light_red.png
+[14.082s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/materials/textures/traffic_light_yellow.png
+[14.089s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/model.config
+[14.094s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_light/model.sdf
+[14.099s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/materials/scripts/traffic_noentry.material
+[14.105s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/materials/textures/traffic_noentry.png
+[14.111s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/model.config
+[14.116s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_noentry/model.sdf
+[14.123s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/materials/scripts/traffic_parking.material
+[14.128s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/materials/textures/traffic_parking.png
+[14.133s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/model.config
+[14.139s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_parking/model.sdf
+[14.144s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/materials/scripts/traffic_pl_left.material
+[14.150s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/materials/textures/traffic_pl_left.png
+[14.158s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/model.config
+[14.166s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_pl_left/model.sdf
+[14.176s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/materials/scripts/traffic_right.material
+[14.184s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/materials/textures/traffic_right.png
+[14.195s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/model.config
+[14.204s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_right/model.sdf
+[14.212s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/materials/scripts/traffic_stop.material
+[14.220s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/materials/textures/traffic_stop.png
+[14.228s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/model.config
+[14.235s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_stop/model.sdf
+[14.243s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/materials/scripts/tunnel.material
+[14.251s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/materials/textures/tunnel.png
+[14.260s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/model.config
+[14.270s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_autorace_2020/traffic_tunnel/model.sdf
+[14.279s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model-1_4.sdf
+[14.290s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.config
+[14.299s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger/model.sdf
+[14.306s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model-1_4.sdf
+[14.313s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.config
+[14.321s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_burger_cam/model.sdf
+[14.328s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/burger_base.stl
+[14.337s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_base.stl
+[14.347s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/bases/waffle_pi_base.stl
+[14.357s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/burger_base.dae
+[14.365s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/lds.dae
+[14.377s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/r200.dae
+[14.383s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.dae
+[14.390s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/astra.jpg
+[14.396s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/lds.stl
+[14.403s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.dae
+[14.409s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/sensors/r200.jpg
+[14.414s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/tire.dae
+[14.422s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_base.dae
+[14.428s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/waffle_pi_base.dae
+[14.436s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/left_tire.stl
+[14.442s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/meshes/wheels/right_tire.stl
+[14.450s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_common/model.config
+[14.456s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.config
+[14.463s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/goal_box/model.sdf
+[14.469s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.config
+[14.475s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/inner_walls/model.sdf
+[14.480s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.config
+[14.488s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/model.sdf
+[14.494s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.config
+[14.499s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle1/model.sdf
+[14.504s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.config
+[14.511s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacle2/model.sdf
+[14.519s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.config
+[14.527s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_dqn_world/obstacles/model.sdf
+[14.536s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.config
+[14.545s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_house/model.sdf
+[14.550s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model-1_4.sdf
+[14.558s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.config
+[14.566s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle/model.sdf
+[14.572s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model-1_4_.sdf
+[14.580s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.config
+[14.587s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_waffle_pi/model.sdf
+[14.595s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/hexagon.dae
+[14.601s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/meshes/wall.dae
+[14.608s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model-1_4.sdf
+[14.615s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.config
+[14.623s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//models/turtlebot3_world/model.sdf
+[14.629s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//rviz/tb3_gazebo.rviz
+[14.637s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/common_properties.urdf
+[14.643s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger.urdf
+[14.657s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_burger_cam.urdf
+[14.666s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle.urdf
+[14.674s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//urdf/turtlebot3_waffle_pi.urdf
+[14.680s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/empty_world.world
+[14.688s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_autorace_2020.world
+[14.696s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage1.world
+[14.701s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage2.world
+[14.707s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage3.world
+[14.715s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_dqn_stage4.world
+[14.722s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_house.world
+[14.729s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo//worlds/turtlebot3_world.world
+[14.736s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle1.hpp
+[14.742s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacle2.hpp
+[14.748s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/obstacles.hpp
+[14.756s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_bar_plugin.hpp
+[14.764s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/traffic_light_plugin.hpp
+[14.771s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/include//turtlebot3_gazebo/turtlebot3_drive.hpp
+[14.779s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/package_run_dependencies/turtlebot3_gazebo
+[14.787s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/parent_prefix_path/turtlebot3_gazebo
+[14.796s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.sh
+[14.805s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/ament_prefix_path.dsv
+[14.814s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.sh
+[14.824s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/environment/path.dsv
+[14.831s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.bash
+[14.838s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.sh
+[14.846s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.zsh
+[14.854s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/local_setup.dsv
+[14.860s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.dsv
+[14.866s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/ament_index/resource_index/packages/turtlebot3_gazebo
+[14.875s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_include_directories-extras.cmake
+[14.883s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/ament_cmake_export_dependencies-extras.cmake
+[14.889s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig.cmake
+[14.895s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/cmake/turtlebot3_gazeboConfig-version.cmake
+[14.903s] -- Symlinking: /home/kyungwoo/turtlebot3_ws/install/turtlebot3_gazebo/share/turtlebot3_gazebo/package.xml
+[14.912s] Invoked command in '/home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_teleop:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_example:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_mission:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_detect:/home/kyungwoo/turtlebot3_ws/install/turtlebot3_autorace_camera:/opt/ros/humble /usr/bin/cmake --install /home/kyungwoo/turtlebot3_ws/build/turtlebot3_gazebo
